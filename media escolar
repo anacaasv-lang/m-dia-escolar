@@ -1,0 +1,24 @@
+programa {
+  funcao inicio() {
+    real nota1, nota2, nota3, media, recuperacao
+    escreva("digite a primeira nota: ")
+    leia  (nota1)
+    escreva ("digite a segunda nota: ")
+    leia (nota2)
+    escreva ("digite a terceira nota: ")
+    leia (nota3)
+    media = (nota1 + nota2 + nota3) /3
+    escreva("sua média é: ", media)
+    se (media <= 7) {escreva (" \nvocê ficou de recuperação.")
+    escreva ( " \n digite a nota da prova de recuperação: ")
+    leia (recuperacao)
+    }
+    senao se (media >= 7){ escreva (" \n você foi aprovado, parabéns!!")}
+    se (recuperacao < 7) { escreva (" você foi reprovado.")}
+    senao se(recuperacao >= 7){
+  escreva("\nVocê foi aprovado")
+}
+
+  }
+}
+
